@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
+import 'package:from_css_color/from_css_color.dart';
+
 
 class Page2 extends StatelessWidget {
   const Page2({super.key});
@@ -14,7 +17,7 @@ class Page2 extends StatelessWidget {
             width: double.infinity,
             padding: const EdgeInsets.all(16), //jarak biar ga mepet
             decoration: const BoxDecoration(
-              color: Color(0xFF3E2723),
+              color: Color(0xFF4E342E),
               borderRadius: BorderRadius.only( //sudut atas melengkung
                 topLeft: Radius.circular(15),
                 topRight: Radius.circular(15),
@@ -87,15 +90,15 @@ class Page2 extends StatelessWidget {
               // NAMA
               Text(
                 "Almaqvirra Putri Rhamadani",
-                style: TextStyle(
-                  fontFamily: 'serif',
-                  fontSize: 34,
-                  color: Colors.brown[800],
-                  fontWeight: FontWeight.w500,
-                  fontStyle: FontStyle.italic,
-                  letterSpacing: 2,
-                  shadows: const [
-                    Shadow(
+                 textAlign: TextAlign.center,
+                    style: GoogleFonts.poppins(
+                      fontSize: 28,
+                      color: fromCssColor('#5C4F4A'),
+                      fontWeight: FontWeight.w500, //ketebelan 
+                      fontStyle: FontStyle.italic,
+                      letterSpacing: 2, //jarak antar huruf
+                      shadows: const [
+                        Shadow(
                       blurRadius: 2,
                       color: Colors.black26,
                       offset: Offset(1, 1),

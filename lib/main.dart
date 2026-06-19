@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'Page2.dart';
+import 'package:from_css_color/from_css_color.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 void main() => runApp(MaterialApp(
       debugShowCheckedModeBanner: false,
@@ -46,10 +48,9 @@ class Home extends StatelessWidget {
                   Text(
                     "Almaqvirra Putri Rhamadani",
                     textAlign: TextAlign.center,
-                    style: TextStyle(
-                      fontFamily: 'serif',
+                    style: GoogleFonts.poppins(
                       fontSize: 28,
-                      color: Colors.brown[200],
+                      color: fromCssColor('#DBCEA5'),
                       fontWeight: FontWeight.w500, //ketebelan 
                       fontStyle: FontStyle.italic,
                       letterSpacing: 2, //jarak antar huruf
